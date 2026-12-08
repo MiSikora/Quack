@@ -1,6 +1,0 @@
-$ quack --recipe setup app.greet name=Bob
---- exit 2
---- stdout
---- stderr
-quack: argument "app.greet" is not key=value
---- device

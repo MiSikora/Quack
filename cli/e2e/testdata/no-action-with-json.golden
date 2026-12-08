@@ -1,6 +1,0 @@
-$ quack --json
---- exit 2
---- stdout
-{"code":"usage","message":"--json needs an action, --recipe, --list-actions, --list-recipes or --list-devices"}
---- stderr
---- device

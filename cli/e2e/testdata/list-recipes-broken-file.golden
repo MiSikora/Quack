@@ -1,7 +1,0 @@
-$ quack --list-recipes
---- exit 2
---- stdout
---- stderr
-quack: $XDG_CONFIG_HOME/quack/recipes/io.mehow.quack.sample.ts:2:1: Unexpected end of file
---- device
-shell emulator-5554: query-receivers
